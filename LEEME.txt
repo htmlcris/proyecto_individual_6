@@ -1,0 +1,26 @@
+PROYECTO 6 | RUTA - CLASIFICADOR DE ENVIOS SVM
+
+1. Aplicacion de escritorio Tkinter (Windows/macOS/Linux)
+   Descomprime el ZIP. En terminal de esta carpeta:
+   python -m pip install -r versiones_modelo.txt
+   python app_tkinter.py
+   El modelo entrenado ya se incluye. No es necesario ejecutar GridSearch de nuevo.
+   Tkinter viene normalmente con Python de Windows/macOS; en Linux puede requerir python3-tk.
+   Usa un entorno Python compatible con las versiones del archivo. El modelo incluido fue generado con scikit-learn 1.8.0.
+
+2. Entrenamiento local (opcional)
+   python -m pip install -r requirements.txt
+   python proyecto_envios.py
+   Ejecuta desde la carpeta del proyecto; luego abre app_tkinter.py.
+
+3. Google Colab
+   Abre Proyecto_6_Envios_SVM.ipynb en https://colab.research.google.com/
+   Ejecuta en orden. En la seccion 9 aparece una interfaz dentro del navegador (ipywidgets).
+   En la seccion 11 descarga Modelo_Tkinter.zip, copia svm_envios.joblib a resultados/
+   e instala las versiones de versiones_modelo.txt si vas a utilizar ese modelo nuevo.
+   La ventana Tkinter se ejecuta localmente, no en el servidor remoto de Colab.
+
+4. Datos y tarifas simulados. Rangos: 0.2-30 kg, 5-1000 km. El historial solo contiene
+   consultas de la sesion, y se puede exportar a CSV. El archivo joblib debe provenir
+   de este proyecto o de tu propio entrenamiento (no cargar modelos de terceros).
+   Se mantiene el SVM, GridSearch, F1 macro, dataset, metricas y politica de tarifas originales.

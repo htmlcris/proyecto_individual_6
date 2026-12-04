@@ -1,0 +1,4 @@
+param_svm__kernel,params,mean_test_accuracy,mean_test_f1_macro,mean_test_recall_express,mean_test_precision_express
+poly,"{'svm__C': 10, 'svm__class_weight': None, 'svm__coef0': 1, 'svm__degree': 2, 'svm__gamma': 0.1, 'svm__kernel': 'poly'}",0.8699999999999999,0.8593667591297496,0.7713773681515617,0.8834776532069395
+linear,"{'svm__C': 1, 'svm__class_weight': None, 'svm__kernel': 'linear'}",0.86875,0.8591503040743266,0.7875064004096262,0.867395593420547
+rbf,"{'svm__C': 1, 'svm__class_weight': None, 'svm__gamma': 0.1, 'svm__kernel': 'rbf'}",0.86875,0.858078199761044,0.7713773681515618,0.8795860661078052
